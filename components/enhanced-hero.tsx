@@ -94,11 +94,11 @@ export function EnhancedHero() {
         >
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
             <GlitchText
-              text="Unity Game Developer"
+              text="Unityゲーム開発者"
               className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600 block"
             />
             <br />
-            <GlitchText text="I am FujiiGenji" className="text-white block" />
+            <GlitchText text="私は藤井源二です" className="text-white block" />
           </h1>
           <motion.p
             className="text-xl md:text-2xl text-white/70 mb-8"
@@ -106,7 +106,7 @@ export function EnhancedHero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
-            Over the last 7 years, I've been developing projects in Unity as a game designer and programmer.
+            過去7年間、ゲームデザイナー兼プログラマーとしてUnityでプロジェクトを開発してきました。
           </motion.p>
           <motion.div
             className="flex flex-col sm:flex-row gap-4 justify-center"
@@ -120,7 +120,7 @@ export function EnhancedHero() {
               glowColor="rgba(0, 255, 255, 0.7)"
               onClick={() => smoothScrollTo("projects")}
             >
-              View My Work
+              作品を見る
             </AnimatedButton>
             <Link href="/resume">
               <AnimatedButton
@@ -129,7 +129,7 @@ export function EnhancedHero() {
                 icon={<FileText className="h-5 w-5" />}
                 glowColor="rgba(255, 255, 255, 0.3)"
               >
-                Download Resume
+                履歴書をダウンロード
               </AnimatedButton>
             </Link>
           </motion.div>

@@ -18,7 +18,7 @@ export function AboutSection() {
           className="max-w-4xl mx-auto"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-2 text-center">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600">About Me</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600">私について</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-cyan-500 to-purple-600 mx-auto mb-10" />
 
@@ -53,7 +53,7 @@ export function AboutSection() {
                   <div className="w-full h-full rounded-xl overflow-hidden bg-gradient-to-br from-cyan-500/10 to-purple-600/10 border border-white/20 relative">
                     <img
                       src="/images/profile-avatar.png"
-                      alt="Blockchain Developer"
+                      alt="Unityゲーム開発者"
                       className="w-full h-full object-cover filter brightness-95 contrast-105"
                     />
 
@@ -121,8 +121,8 @@ export function AboutSection() {
               transition={{ duration: 0.8, delay: 0.4 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-1xl font-bold mb-2">Unity Game Developer</h3>
-              <i><span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600">I am FujiiGenji.</span></i>
+              <h3 className="text-1xl font-bold mb-2">Unityゲーム開発者</h3>
+              <i><span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600">私は藤井源二です。</span></i>
               <p className="text-white/80 mb-6 leading-relaxed">
                 I’m a Unity game developer with 7 years of experience bringing interactive worlds to life. 
                 I specialize in crafting engaging gameplay systems, smooth user interfaces, and polished game mechanics using Unity and C#.

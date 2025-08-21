@@ -35,25 +35,25 @@ export default function Home() {
               onClick={() => smoothScrollTo("about")}
               className="text-sm text-white/70 hover:text-white transition-colors cursor-pointer"
             >
-              About
+              私について
             </button>
             <button
               onClick={() => smoothScrollTo("skills")}
               className="text-sm text-white/70 hover:text-white transition-colors cursor-pointer"
             >
-              Skills
+              スキル
             </button>
             <button
               onClick={() => smoothScrollTo("projects")}
               className="text-sm text-white/70 hover:text-white transition-colors cursor-pointer"
             >
-              Projects
+              プロジェクト
             </button>
             <button
               onClick={() => smoothScrollTo("contact")}
               className="text-sm text-white/70 hover:text-white transition-colors cursor-pointer"
             >
-              Contact
+              お問い合わせ
             </button>
           </nav>
           <div className="flex items-center gap-4">
@@ -65,7 +65,7 @@ export default function Home() {
             </Link>
             <button onClick={() => smoothScrollTo("contact")}>
               <AnimatedButton variant="primary" icon={<ArrowRight className="h-4 w-4" />}>
-                Contact Me
+                お問い合わせ
               </AnimatedButton>
             </button>
           </div>
